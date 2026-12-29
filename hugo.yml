@@ -15,4 +15,10 @@ menu:
       weight: 2
     - name: "GitHub"
       url: "https://github.com/Molitvan"
-      weight: 3
+      weight: 4
+    - name: "YouTube"
+      url: "https://youtube.com/@Molitvan"
+      weight: 5
+    - name: "Audiopub"
+      url: "https://audiopub.site/user/@molitvan"
+      weight: 6
