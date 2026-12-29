@@ -40,6 +40,8 @@ An external companion app to make Rhythm Heaven Fever accessible to blind player
 
 A list of all blind-accessible videogames (including mods)
 
+I was the maintainer of this for over 2 years, but now it's maintained by someone else.
+
 [View the project](https://go.molitvan.me/AccessibleGames)
 
 ## Blind Producers
