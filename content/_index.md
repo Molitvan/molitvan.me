@@ -50,6 +50,16 @@ A place for blind producers to connect, learn and share ideas. This one isn't re
 
 [Visit the Blind Producers website](https://blindproducers.org)
 
+# My Content
+
+I also make content on YouTube and Audiopub about all kinds of stuff, mostly related to accessible gaming and tech.
+
+[Check out my content](/content)
+
+[Check out my YouTube](https://youtube.com/@Molitvan)
+
+[Check out my Audiopub](https://audiopub.site/user/@molitvan)
+
 # My Smaller Projects and Contributions
 
 In this section you can find some other things I did and some projects I contributed to.

@@ -1,3 +1,13 @@
 {{ define "main" }}
     {{ .Content }}
-{{ end }}
+
+    {{ if .Params.PostListing }}
+        {{ range .RegularPages.ByDate.Reverse }}
+            <article>
+                <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+                <p>{{ .Description }}</p>
+            </article>
+        {{ end }}
+    {{ end }}
+    {{ end }}
